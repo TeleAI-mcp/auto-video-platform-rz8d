@@ -1,2 +1,3 @@
-# auto-video-platform-rz8d
-Automated issue comment bot repository
+# Auto Video Platform Rz8D
+
+Automated issue comment bot repository.
